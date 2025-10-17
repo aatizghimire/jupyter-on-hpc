@@ -1,7 +1,7 @@
 ## Installing Conda
 Once logging in to Tribhuvan University High Performance Computing, you will need to have either [Anaconda](https://www.anaconda.com/) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) installed on your scratch directory. Anaconda is distribution of the Python and R programming languages for scientific computing, aiming to simplify package management and deployment. Anaconda comes with +150 data science packages, whereas Miniconda, a small bootstrap version of Anaconda, comes with a handful of what's needed.
 
-1. Check the Neuron system specification
+1. Check the system specification
 ```
 [mdsaatiz@tuhpc:~]$ cat /etc/*release*
 OpenHPC release 3 (EL_9)
